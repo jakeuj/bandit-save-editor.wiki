@@ -47,7 +47,7 @@
 - [各版功能與驗收紀錄](https://github.com/jakeuj/bandit-save-editor/blob/main/docs/releases.md)：逐版限制與實測證據。
 - [維護索引](https://github.com/jakeuj/bandit-save-editor/blob/main/docs/maintenance.md)：開發與維護入口。
 - [存檔知識調查](https://github.com/jakeuj/bandit-save-editor/blob/main/docs/research/save-knowledge.md)：欄位、公式與來源。
-- [Mac 原生執行指南](https://bandit.jakeuj.com/mac.html)：實驗性啟動器的獨立指南；尚未核對遊戲 V1.0.12.2。
+- [Mac 原生執行指南](https://bandit.jakeuj.com/mac.html)：實驗性啟動器的獨立指南；遊戲 V1.0.12.2 已完成路徑修正的靜態核對，Mac 實機啟動與存讀待補驗。
 - [回報問題](https://github.com/jakeuj/bandit-save-editor/issues)。
 
 本 Wiki 是玩家導覽；詳細規則與證據以 repo 文件為準。[本次整理基準](https://github.com/jakeuj/bandit-save-editor/tree/b3a06a3)。
