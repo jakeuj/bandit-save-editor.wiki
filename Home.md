@@ -29,7 +29,7 @@
 
 ## 版本與範圍
 
-本 Wiki 於 **2026-10-25** 依 repo 已提交文件整理：修改器 **v2.32**，知識對應遊戲 **V1.0.12.2**。遊戲改版後需重新核對相容性；存檔沒有可靠的完整 build 指紋，不能只靠檔案能載入就認定相容。
+本 Wiki 於 **2026-10-27** 依 repo 已提交文件整理：修改器 **v2.32**，知識對應遊戲 **V1.0.12.2**。遊戲已於 2026-10-27 更新到 **V1.0.13.0**（新增武庫、當鋪等），修改器尚未對新版重新核對。遊戲改版後需重新核對相容性；存檔沒有可靠的完整 build 指紋，不能只靠檔案能載入就認定相容。
 
 - v2.32 改善介面：手機以「全部功能」選單切換功能，角色頁加頁內導覽，進階養成區可收合；寫入規則與數值限制不變。
 - v2.29–v2.31 開放超限群組：招募技術 #33 到 599（v2.29）、已選洗練槽的詞條係數到 1000（v2.30）、品質 6 普通裝備的第六槽詞條（v2.31）；品質 7 判定不開放。
@@ -48,7 +48,7 @@
 - [各版功能與驗收紀錄](https://github.com/jakeuj/bandit-save-editor/blob/main/docs/releases.md)：逐版限制與實測證據。
 - [維護索引](https://github.com/jakeuj/bandit-save-editor/blob/main/docs/maintenance.md)：開發與維護入口。
 - [存檔知識調查](https://github.com/jakeuj/bandit-save-editor/blob/main/docs/research/save-knowledge.md)：欄位、公式與來源。
-- [Mac 原生執行指南](https://bandit.jakeuj.com/mac.html)：實驗性啟動器的獨立指南；遊戲 V1.0.12.2 已完成路徑修正的靜態核對，Mac 實機啟動與存讀待補驗。
+- [Mac 原生執行指南](https://bandit.jakeuj.com/mac.html)：實驗性啟動器的獨立指南；遊戲 V1.0.13.0 已在 Apple Silicon 隔離驗證啟動、存讀與重啟讀回。
 - [回報問題](https://github.com/jakeuj/bandit-save-editor/issues)。
 
 本 Wiki 是玩家導覽；詳細規則與證據以 repo 文件為準。[本次整理基準](https://github.com/jakeuj/bandit-save-editor/tree/b3a06a3)。
