@@ -29,8 +29,10 @@
 
 ## 版本與範圍
 
-本 Wiki 於 **2026-11-04** 依 repo 已提交文件整理：修改器 **v2.43**，知識對應遊戲 **V1.0.17.0**。遊戲改版後需重新核對相容性；存檔沒有可靠的完整 build 指紋，不能只靠檔案能載入就認定相容。
+本 Wiki 於 **2026-11-09** 依 repo 已提交文件整理：修改器 **v2.45**，知識對應遊戲 **V1.0.19.0**。遊戲改版後需重新核對相容性；存檔沒有可靠的完整 build 指紋，不能只靠檔案能載入就認定相容。
 
+- v2.45 改為對應遊戲 V1.0.19.0：新版開始把符文算進角色屬性，但職業精通與符文鑲嵌在正式遊戲仍未開放，符文相關資料維持唯讀；渡劫台改成可從列表選角、戰役進度改用新存法，都不影響既有功能。原有功能全部維持開放，新版存檔的存讀已在 Mac 隔離副本核對。見[本版說明](https://github.com/jakeuj/bandit-save-editor/blob/main/docs/releases.md#v245-遊戲-v10190)。
+- v2.44 改為對應遊戲 V1.0.18.0（Steam 公告 V1.0.18.2）：新版預留職業精通與符文，存檔多一層「職業精通與符文」（共 25 層），欄位圖鑑把這層標為唯讀；新增的 310 種符文不列入可修改材料，原有 220 種材料照常可改。裝備存取／穿卸新流程與內丹精煉固定最大主屬性係數已在 Windows 隔離副本重驗。見[本版說明](https://github.com/jakeuj/bandit-save-editor/blob/main/docs/releases.md#v244-遊戲-v10180)。
 - v2.43 技藝上限逐項原因提示：一般／進階預覽會逐項列出問題，並在對應輸入框下指出技藝名稱、目標上限、目前等級與經驗餘額，提供修正方向；修改輸入後須重新預覽，寫入範圍與整組還原規則不變。見[降低上限的原因與修正](常見問題#降低技藝上限的逐項原因)。
 - 進階模式離線補驗（2026-11-04）：單檔 HTML／PWA 在 1280px／390px 的逐項提示、預覽、九上限設 100、合法降低、精確下載與重新開頁讀回已通過自動驗證；新增四案加既有一般模式三案，共七案通過。這次只補驗既有功能，見[離線使用與驗證範圍](操作教學#技藝上限離線使用)。
 - v2.42 技藝上限介面改善：同角色切換一般／進階模式保留九項輸入草稿，並清除舊預覽；進階模式可按「全部填入 100」，重新預覽、確認後套用。按鈕只填草稿，角色資格、等級與餘額限制及整組還原規則維持原有行為。 [操作方式](操作教學#技藝上限)。
@@ -60,7 +62,7 @@
 - [各版功能與驗收紀錄](https://github.com/jakeuj/bandit-save-editor/blob/main/docs/releases.md)：逐版限制與實測證據。
 - [維護索引](https://github.com/jakeuj/bandit-save-editor/blob/main/docs/maintenance.md)：開發與維護入口。
 - [存檔知識調查](https://github.com/jakeuj/bandit-save-editor/blob/main/docs/research/save-knowledge.md)：欄位、公式與來源。
-- [Mac 原生執行指南](https://bandit.jakeuj.com/mac.html)：實驗性啟動器的獨立指南；遊戲 V1.0.13.0–V1.0.15.0 與 V1.0.17.0 已在 Apple Silicon 隔離驗證啟動、存讀與重啟讀回。
+- [Mac 原生執行指南](https://bandit.jakeuj.com/mac.html)：實驗性啟動器的獨立指南；遊戲 V1.0.13.0–V1.0.15.0、V1.0.17.0 與 V1.0.19.0 已在 Apple Silicon 隔離驗證啟動、存讀與重啟讀回（需開 Mac 版 Steam）；V1.0.18.0 只做過靜態核對。
 - [回報問題](https://github.com/jakeuj/bandit-save-editor/issues)。
 
 本 Wiki 是玩家導覽；詳細規則與證據以 repo 文件為準。[本次整理基準](https://github.com/jakeuj/bandit-save-editor/tree/e61515da851d43488a7a67c154a756a73ec2eb86)。
